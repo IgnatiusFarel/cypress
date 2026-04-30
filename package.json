@@ -1,0 +1,40 @@
+{
+  "name": "learn-cypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Farel Kusuma Dewa",
+  "license": "ISC",
+  "description": "Just to document learning journey as internship at TMMIN (30-4-26)",
+  "devDependencies": {
+    "cypress": "^15.2.0",
+    "@cypress/grep": "^5.0.0",
+    "@types/node": "^20.11.5",
+    "ajv": "^8.16.0",
+    "cypress-ajv-schema-validator": "^2.0.2",
+    "cypress-localstorage-commands": "^2.2.3",
+    "cypress-map": "^1.43.0",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "cypress-multi-reporters": "^1.6.4",
+    "cypress-plugin-api": "^2.11.2",
+    "cypress-real-events": "^1.15.0",
+    "cypress-recurse": "^1.37.1",
+    "cypress-wait-until": "^1.7.0",
+    "date-fns": "^3.6.0",
+    "dayjs": "^1.10.4",
+    "eslint": "^7.11.0",
+    "husky": "^9.1.7",
+    "jest-junit": "^11.1.0",
+    "lint-staged": "^16.1.0",
+    "mocha-junit-reporter": "^2.2.1",
+    "prettier": "^2.8.8",
+    "typescript": "^5.5.4",
+    "wick-a11y": "^2.3.0"
+  },
+  "dependencies": {
+    "cypress-bootstrap": "^2.0.1"
+  }
+}
